@@ -1,0 +1,207 @@
+
+.detail-page.data-v-f9e8ca15 {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #e0ebff 0%, #f9fafb 36%, #f3f4f6 100%);
+  padding-bottom: 120rpx;
+}
+.cover.data-v-f9e8ca15 {
+  width: 100%;
+  height: 360rpx;
+  background-color: #e5e7eb;
+}
+.body.data-v-f9e8ca15 {
+  margin-top: -12rpx; /* 整体往下一点，减少与图片的重叠 */
+  padding: 28rpx 20rpx 32rpx; /* 顶部多一点留白 */
+  background-color: #ffffff;
+  border-top-left-radius: 28rpx;
+  border-top-right-radius: 28rpx;
+  box-shadow: 0 -10rpx 28rpx rgba(15, 23, 42, 0.08);
+}
+.title-row.data-v-f9e8ca15 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 8rpx;
+}
+.title.data-v-f9e8ca15 {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.5;
+}
+.meta-card.data-v-f9e8ca15 {
+  margin-bottom: 14rpx;
+  padding: 18rpx 20rpx;
+  border-radius: 20rpx;
+  background-color: #ffffff;
+  border-width: 1rpx;
+  border-style: solid;
+  border-color: #e5e7eb;
+  box-shadow: 0 4rpx 12rpx rgba(15, 23, 42, 0.02);
+}
+.meta-row.data-v-f9e8ca15 {
+  margin-bottom: 10rpx;
+}
+.meta-text.data-v-f9e8ca15 {
+  font-size: 22rpx;
+  color: #9ca3af;
+}
+.tag.data-v-f9e8ca15 {
+  font-size: 22rpx;
+  padding: 4rpx 16rpx;
+  border-radius: 999rpx;
+  background-color: #e5e7eb;
+  color: #374151;
+}
+.tag.primary.data-v-f9e8ca15 {
+  background-color: #eef2ff;
+  color: #4338ca;
+}
+.title-value.data-v-f9e8ca15 {
+  font-size: 28rpx;
+  font-weight: 600;
+}
+.status-text.data-v-f9e8ca15 {
+  font-size: 24rpx;
+}
+.status-pending.data-v-f9e8ca15 {
+  color: #4b5563;
+}
+.status-success.data-v-f9e8ca15 {
+  color: #166534;
+}
+.status-closed.data-v-f9e8ca15 {
+  color: #b91c1c;
+}
+.info-card.data-v-f9e8ca15 {
+  margin-top: 18rpx;
+  padding: 18rpx 20rpx;
+  border-radius: 20rpx;
+  background-color: #f9fafb;
+  border-left-width: 6rpx;
+  border-left-style: solid;
+  border-left-color: #16a34a;
+}
+.info-row.data-v-f9e8ca15 {
+  padding: 16rpx 0;
+  border-bottom-width: 1rpx;
+  border-bottom-style: solid;
+  border-bottom-color: #e5e7eb;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.info-row.no-border.data-v-f9e8ca15 {
+  border-bottom-width: 0;
+}
+.info-label.data-v-f9e8ca15 {
+  font-size: 24rpx;
+  color: #6b7280;
+}
+.info-value.data-v-f9e8ca15 {
+  font-size: 26rpx;
+  color: #111827;
+  margin-left: 32rpx;
+  max-width: 62%;
+  text-align: right;
+}
+.desc-card.data-v-f9e8ca15 {
+  margin-top: 16rpx;
+  padding: 18rpx 16rpx 20rpx;
+  border-radius: 20rpx;
+  background-color: #f9fafb;
+  border-left-width: 6rpx;
+  border-left-style: solid;
+  border-left-color: #e5e7eb;
+}
+.desc-title.data-v-f9e8ca15 {
+  font-size: 26rpx;
+  color: #4b5563;
+  font-weight: 600;
+  margin-bottom: 6rpx;
+}
+.desc-body.data-v-f9e8ca15 {
+  padding-top: 4rpx;
+}
+.desc-text.data-v-f9e8ca15 {
+  font-size: 26rpx;
+  color: #111827;
+  line-height: 1.6;
+}
+.bottom-bar.data-v-f9e8ca15 {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 12rpx 24rpx 24rpx;
+  background-color: #ffffff;
+  box-shadow: 0 -6rpx 18rpx rgba(15, 23, 42, 0.08);
+}
+.btn.primary.data-v-f9e8ca15 {
+  width: 100%;
+  padding: 20rpx 24rpx;
+  border-radius: 999rpx;
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-size: 28rpx;
+}
+.btn.ghost.data-v-f9e8ca15 {
+  margin-top: 12rpx;
+  padding: 10rpx 0;
+  background-color: transparent;
+  color: #6b7280;
+  border-width: 0;
+  font-size: 24rpx;
+}
+.claim-mask.data-v-f9e8ca15 {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(15, 23, 42, 0.45);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 999;
+}
+.claim-panel.data-v-f9e8ca15 {
+  width: 100%;
+  padding: 20rpx 24rpx 28rpx;
+  background-color: #ffffff;
+  border-top-left-radius: 24rpx;
+  border-top-right-radius: 24rpx;
+  box-shadow: 0 -16rpx 40rpx rgba(15, 23, 42, 0.18);
+}
+.claim-header.data-v-f9e8ca15 {
+  margin-bottom: 16rpx;
+}
+.claim-title.data-v-f9e8ca15 {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 6rpx;
+}
+.claim-subtitle.data-v-f9e8ca15 {
+  font-size: 24rpx;
+  color: #6b7280;
+}
+.claim-textarea.data-v-f9e8ca15 {
+  width: 100%;
+  min-height: 120rpx;
+  padding: 16rpx 18rpx;
+  margin-top: 8rpx;
+  border-radius: 16rpx;
+  background-color: #f3f4f6;
+  font-size: 26rpx;
+  color: #111827;
+  box-sizing: border-box;
+}
+.claim-actions.data-v-f9e8ca15 {
+  margin-top: 20rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}

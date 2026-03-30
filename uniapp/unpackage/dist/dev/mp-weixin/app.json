@@ -1,0 +1,57 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/auth/login",
+    "pages/auth/register",
+    "pages/lost/index",
+    "pages/lost/detail",
+    "pages/lost/publish",
+    "pages/found/index",
+    "pages/found/detail",
+    "pages/found/publish",
+    "pages/notification/index",
+    "pages/claim/index",
+    "pages/claim/audit",
+    "pages/profile/index",
+    "pages/profile/info",
+    "pages/profile/my-publish"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "失物招领",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#4f46e5",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/home.png",
+        "selectedIconPath": "static/home.png"
+      },
+      {
+        "pagePath": "pages/lost/index",
+        "text": "失物",
+        "iconPath": "static/sw.png",
+        "selectedIconPath": "static/sw.png"
+      },
+      {
+        "pagePath": "pages/found/index",
+        "text": "招领",
+        "iconPath": "static/zl.png",
+        "selectedIconPath": "static/zl.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "static/wd.png",
+        "selectedIconPath": "static/wd.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}
